@@ -1,0 +1,19 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-12-02-06-11-18
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected	opcode	opcode_name
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool	count	string
+1795781580.393304	CfxJMK2qnpos129lq1	192.168.100.129	44349	192.168.100.1	53	udp	45323	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781585.228228	CfxJMK2qnpos129lq1	192.168.100.129	44349	192.168.100.1	53	udp	45323	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781590.433166	CPXhZBYfDfDnX7dld	192.168.100.129	42724	192.168.100.1	53	udp	7028	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781595.270475	CPXhZBYfDfDnX7dld	192.168.100.129	42724	192.168.100.1	53	udp	7028	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781590.432505	Cp4qVfrrk26aZhd1f	192.168.100.129	41386	192.168.100.1	53	udp	60902	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781595.261194	Cp4qVfrrk26aZhd1f	192.168.100.129	41386	192.168.100.1	53	udp	60902	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781590.474214	CldhXZZM6bKHQiL2k	192.168.100.129	52690	192.168.100.1	53	udp	14012	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781595.309892	CldhXZZM6bKHQiL2k	192.168.100.129	52690	192.168.100.1	53	udp	14012	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781590.409618	Cj9Z9S1nLiPCoLROR7	192.168.100.129	39739	192.168.100.1	53	udp	45650	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+1795781595.241783	Cj9Z9S1nLiPCoLROR7	192.168.100.129	39739	192.168.100.1	53	udp	45650	-	128.100.168.192.in-addr.arpa	1	C_INTERNET	12	PTR	-	-	F	F	T	F	0	-	-	F	0	query
+#close	2026-12-02-06-11-18

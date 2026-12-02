@@ -1,0 +1,19 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-12-02-06-11-18
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	duration	orig_bytes	resp_bytes	conn_state	local_orig	local_resp	missed_bytes	history	orig_pkts	orig_ip_bytes	resp_pkts	resp_ip_bytes	tunnel_parents	ip_proto
+#types	time	string	addr	port	addr	port	enum	string	interval	count	count	string	bool	bool	count	string	count	count	count	count	set[string]	count
+1795781580.284765	CRozeM6GljhaUVob4	192.168.100.128	38404	192.168.100.129	22	tcp	ssh	9.783810	1539	2070	SF	T	T	0	ShADadFf	14	2275	15	2858	-	6
+1795781580.393304	CfxJMK2qnpos129lq1	192.168.100.129	44349	192.168.100.1	53	udp	dns	4.834924	92	0	S0	T	T	0	D	2	148	0	0	-	17
+1795781590.433166	CPXhZBYfDfDnX7dld	192.168.100.129	42724	192.168.100.1	53	udp	dns	4.837309	92	0	S0	T	T	0	D	2	148	0	0	-	17
+1795781590.432505	Cp4qVfrrk26aZhd1f	192.168.100.129	41386	192.168.100.1	53	udp	dns	4.828689	92	0	S0	T	T	0	D	2	148	0	0	-	17
+1795781590.474214	CldhXZZM6bKHQiL2k	192.168.100.129	52690	192.168.100.1	53	udp	dns	4.835678	92	0	S0	T	T	0	D	2	148	0	0	-	17
+1795781590.409618	Cj9Z9S1nLiPCoLROR7	192.168.100.129	39739	192.168.100.1	53	udp	dns	4.832165	92	0	S0	T	T	0	D	2	148	0	0	-	17
+1795781590.295470	CMpszj2t2we8JZ5bSf	192.168.100.128	51414	192.168.100.129	22	tcp	ssh	9.852469	1587	2106	SF	T	T	0	ShADadFf	13	2271	17	2998	-	6
+1795781590.294469	CQX0tAUhgAR6qlig	192.168.100.128	51388	192.168.100.129	22	tcp	ssh	11.236039	1571	2138	SF	T	T	0	ShADadFf	13	2255	17	3030	-	6
+1795781590.294468	CAwIlG3CNFz2nnuIga	192.168.100.128	51390	192.168.100.129	22	tcp	ssh	11.206460	1587	2138	SF	T	T	0	ShADadFf	13	2271	17	3030	-	6
+1795781590.294463	C63Kd92FQq32NG24H7	192.168.100.128	51386	192.168.100.129	22	tcp	ssh	11.226559	1571	2138	SF	T	T	0	ShADadFf	13	2255	17	3030	-	6
+#close	2026-12-02-06-11-18

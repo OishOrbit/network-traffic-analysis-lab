@@ -1,0 +1,14 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ssh
+#open	2026-12-02-06-11-18
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	auth_success	auth_attempts	direction	client	server	cipher_alg	mac_alg	compression_alg	kex_alg	host_key_alg	host_key_fingerprint
+#types	time	string	addr	port	addr	port	count	bool	count	enum	string	string	string	string	string	string	string	string
+1795781580.285385	CRozeM6GljhaUVob4	192.168.100.128	38404	192.168.100.129	22	2	-	0	-	SSH-2.0-libssh_0.12.2	SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1	aes256-ctr	hmac-sha1	none	diffie-hellman-group-exchange-sha1	ssh-rsa	SHA256:BQHm5EoHX9GCiOLuVscegPXLQOsuPs+E
+1795781590.296168	CMpszj2t2we8JZ5bSf	192.168.100.128	51414	192.168.100.129	22	2	T	1	-	SSH-2.0-libssh_0.12.2	SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1	aes256-ctr	hmac-sha1	none	diffie-hellman-group-exchange-sha1	ssh-rsa	SHA256:BQHm5EoHX9GCiOLuVscegPXLQOsuPs+E
+1795781590.295385	CQX0tAUhgAR6qlig	192.168.100.128	51388	192.168.100.129	22	2	F	1	-	SSH-2.0-libssh_0.12.2	SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1	aes256-ctr	hmac-sha1	none	diffie-hellman-group-exchange-sha1	ssh-rsa	SHA256:BQHm5EoHX9GCiOLuVscegPXLQOsuPs+E
+1795781590.295497	CAwIlG3CNFz2nnuIga	192.168.100.128	51390	192.168.100.129	22	2	F	1	-	SSH-2.0-libssh_0.12.2	SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1	aes256-ctr	hmac-sha1	none	diffie-hellman-group-exchange-sha1	ssh-rsa	SHA256:BQHm5EoHX9GCiOLuVscegPXLQOsuPs+E
+1795781590.295468	C63Kd92FQq32NG24H7	192.168.100.128	51386	192.168.100.129	22	2	F	1	-	SSH-2.0-libssh_0.12.2	SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1	aes256-ctr	hmac-sha1	none	diffie-hellman-group-exchange-sha1	ssh-rsa	SHA256:BQHm5EoHX9GCiOLuVscegPXLQOsuPs+E
+#close	2026-12-02-06-11-18

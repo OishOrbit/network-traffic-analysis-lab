@@ -1,2 +1,4 @@
 suricata-out/**/eve.json
 suricata-out/**/stats.log
+suricata-out/**/eve.json
+suricata-out/**/stats.log

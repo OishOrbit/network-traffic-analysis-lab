@@ -1,0 +1,20 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-12-02-06-33-48
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	duration	orig_bytes	resp_bytes	conn_state	local_orig	local_resp	missed_bytes	history	orig_pkts	orig_ip_bytes	resp_pkts	resp_ip_bytes	tunnel_parents	ip_proto
+#types	time	string	addr	port	addr	port	enum	string	interval	count	count	string	bool	bool	count	string	count	count	count	count	set[string]	count
+1796192850.550268	CaN9Aq5XwWyNeCVI5	192.168.100.128	47002	192.168.100.129	80	tcp	http	0.093020	79	1099	SF	T	T	0	ShADadFf	9	555	7	1471	-	6
+1796192870.665095	CGGr7j4via2mqiWzy5	192.168.100.128	39212	192.168.100.129	80	tcp	http	0.016327	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796192890.706409	C0cZkm4LyqdIab4Dcb	192.168.100.128	40820	192.168.100.129	80	tcp	http	0.015338	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796192910.745218	Cqex9z4XpwvKiKggC2	192.168.100.128	53344	192.168.100.129	80	tcp	http	0.012950	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796192930.783946	CN5Qsa4H5rp8Wz5PQ7	192.168.100.128	40300	192.168.100.129	80	tcp	http	0.013017	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796192950.815452	Cgsgpk2RFn1zYAeoRb	192.168.100.128	46966	192.168.100.129	80	tcp	http	0.014141	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796192970.848966	CdkChARlmOdJBGWs5	192.168.100.128	44260	192.168.100.129	80	tcp	http	0.010992	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796192990.877573	Co42oh2Ynx7pN9eTrg	192.168.100.128	58152	192.168.100.129	80	tcp	http	0.011446	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796193010.906929	C0ar4l4aO2QWrgCWlg	192.168.100.128	42558	192.168.100.129	80	tcp	http	0.015594	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796193030.945198	C4knDa2VfV8MDGD4wk	192.168.100.128	43852	192.168.100.129	80	tcp	http	0.011791	79	1067	SF	T	T	0	ShADadFf	6	399	4	1283	-	6
+1796193170.615047	CmijIIUVCIJtZoNM2	192.168.100.129	138	192.168.100.255	138	udp	-	0.000001	459	0	S0	T	T	0	D	2	515	0	0	-	17
+#close	2026-12-02-06-33-48

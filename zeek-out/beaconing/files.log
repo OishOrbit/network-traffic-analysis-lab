@@ -1,0 +1,19 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-12-02-06-33-48
+#fields	ts	fuid	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	source	depth	analyzers	mime_type	filename	duration	local_orig	is_orig	seen_bytes	total_bytes	missing_bytes	overflow_bytes	timedout	parent_fuid	md5	sha1	sha256	extracted	extracted_cutoff	extracted_size
+#types	time	string	string	addr	port	addr	port	string	count	set[string]	string	string	interval	bool	bool	count	count	count	count	bool	string	string	string	string	string	bool	count
+1796192850.638490	FFSngM1D77wsNsTQrb	CaN9Aq5XwWyNeCVI5	192.168.100.128	47002	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000676	T	F	891	-	0	0	F	-	-	-	-	-	-	-
+1796192870.680418	Flrri02M10hhTngTWc	CGGr7j4via2mqiWzy5	192.168.100.128	39212	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+1796192890.720788	F0Npc11lq6tRgU881l	C0cZkm4LyqdIab4Dcb	192.168.100.128	40820	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+1796192910.757278	FozUm721tMJbUsh6Q5	Cqex9z4XpwvKiKggC2	192.168.100.128	53344	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+1796192930.795989	F27dYR2r8DYGkQf2Cl	CN5Qsa4H5rp8Wz5PQ7	192.168.100.128	40300	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+1796192950.828900	Fxk81v39gUs7zdAP	Cgsgpk2RFn1zYAeoRb	192.168.100.128	46966	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+1796192970.859208	FCXRuSmVt6vrfP2m7	CdkChARlmOdJBGWs5	192.168.100.128	44260	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+1796192990.888363	FXJ97d38V9Po88txP2	Co42oh2Ynx7pN9eTrg	192.168.100.128	58152	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+1796193010.921204	FKFHG64OXTFbu6xYA	C0ar4l4aO2QWrgCWlg	192.168.100.128	42558	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+1796193030.956326	F39acI1FMox2yEAjof	C4knDa2VfV8MDGD4wk	192.168.100.128	43852	192.168.100.129	80	HTTP	0	(empty)	text/html	-	0.000000	T	F	891	891	0	0	F	-	-	-	-	-	-	-
+#close	2026-12-02-06-33-48
